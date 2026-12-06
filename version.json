@@ -1,4 +1,4 @@
 {
-  "app": {"version": 5, "name": "1.3.1", "file": "RemoteLink.apk", "sha256": "984c4bc5e03f89a5cdaca192f02530985914e6b16e9bd3bb7e8d17571ebba306"},
+  "app": {"version": 6, "name": "1.3.2", "file": "RemoteLink.apk", "sha256": "a2486e048e18d23caecf22fbbbfc8d7f4eaa9630750a352708570085fa228fa9"},
   "laptop": {"version": 4, "name": "v4", "file": "RemoteLink-Laptop.jar", "sha256": "85267f4c6776dd7cc2e2e508f6544660b0da890abdeca03c029e792ee4b1066f"}
 }
